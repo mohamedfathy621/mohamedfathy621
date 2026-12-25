@@ -15,7 +15,7 @@ That code is private. These projects are public:
 | [Educational streaming platform](https://github.com/mohamedfathy621/educational-streaming-platform) | Android apps for students and admins, with private video streaming and one phone per account. Arabic and English. | React Native, TypeScript, Cloudflare Workers, D1, Backblaze B2 |
 | [AI Assistant Dashboard](https://github.com/mohamedfathy621/ai-assistant-dashboard) | Windows app that has AI coding agents build software in small, tested, reviewed steps. | C++20 |
 | Hotel management portal ([API](https://github.com/mohamedfathy621/hotel-management-portal-back-end), [web app](https://github.com/mohamedfathy621/hotel-management-portal-front-end), [landing page](https://mohamedfathy621.github.io/hotel-landing-mui/)) | Reservations, dining, room service and live chat for hotel staff and guests. Built with Claude Code from my own architecture and component templates. | React, TypeScript, Redux Toolkit, Express, Prisma, Socket.IO |
-| [Prayer time](https://github.com/mohamedfathy621/prayer_time) | VS Code extension that shows Cairo prayer times in your PC's time zone, for people working remotely on foreign hours. | JavaScript |
+| [Hieroglyphics detection](https://github.com/mohamedfathy621/hieroglpyhics_detection) | Finds and separates the symbols in photos of hieroglyphic inscriptions, ready to pass to a classification model. | Python, OpenCV, scikit-image |
 
 ## Tools I use
 
